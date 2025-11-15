@@ -1,0 +1,124 @@
+/* Estilos personalizados para la Pokédex */
+body {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.pokemon-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    height: 100%;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.pokemon-image {
+    max-height: 150px;
+    object-fit: contain;
+    width: 100%;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.pokemon-name {
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.pokemon-id {
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+.pokemon-types {
+    margin-top: 8px;
+}
+
+.type-badge {
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+/* Estilos por tipo de Pokémon */
+.type-normal { background-color: #A8A878; }
+.type-fire { background-color: #F08030; }
+.type-water { background-color: #6890F0; }
+.type-electric { background-color: #F8D030; }
+.type-grass { background-color: #78C850; }
+.type-ice { background-color: #98D8D8; }
+.type-fighting { background-color: #C03028; }
+.type-poison { background-color: #A040A0; }
+.type-ground { background-color: #E0C068; }
+.type-flying { background-color: #A890F0; }
+.type-psychic { background-color: #F85888; }
+.type-bug { background-color: #A8B820; }
+.type-rock { background-color: #B8A038; }
+.type-ghost { background-color: #705898; }
+.type-dragon { background-color: #7038F8; }
+.type-dark { background-color: #705848; }
+.type-steel { background-color: #B8B8D0; }
+.type-fairy { background-color: #EE99AC; }
+
+.type-normal,
+.type-fire,
+.type-water,
+.type-electric,
+.type-grass,
+.type-ice,
+.type-fighting,
+.type-poison,
+.type-ground,
+.type-flying,
+.type-psychic,
+.type-bug,
+.type-rock,
+.type-ghost,
+.type-dragon,
+.type-dark,
+.type-steel,
+.type-fairy {
+    color: white;
+    border: none;
+}
+
+.pokemon-stats {
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+.stat-bar {
+    height: 8px;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    height: 100%;
+    background-color: #0d6efd;
+    border-radius: 4px;
+}
+
+.pokemon-abilities {
+    margin-top: 10px;
+}
+
+.pokemon-modal-image {
+    max-height: 300px;
+    object-fit: contain;
+    width: 100%;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
